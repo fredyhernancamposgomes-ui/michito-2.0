@@ -1,0 +1,38 @@
+{
+  "items": {
+    "madera": { "name": "Madera", "type": "material", "color": "#a9713f" },
+    "piedra": { "name": "Piedra", "type": "material", "color": "#8b939c" },
+    "fibra": { "name": "Fibra", "type": "material", "color": "#c9d26a" },
+    "mineral": { "name": "Mineral", "type": "material", "color": "#7f9ab0" },
+    "lingote": { "name": "Lingote", "type": "material", "color": "#e0a94a" },
+    "nucleo": { "name": "Núcleo", "type": "material", "color": "#c95a8a" },
+    "cristal": { "name": "Cristal", "type": "material", "color": "#8fe3e8" },
+    "hongo": { "name": "Hongo", "type": "material", "color": "#c9556a" },
+    "petalos": { "name": "Pétalos", "type": "material", "color": "#f2a7c3" },
+    "hacha_piedra": { "name": "Hacha de piedra", "short": "Hacha", "type": "tool", "tool": "axe", "power": 3, "color": "#b8bcc4" },
+    "pico_piedra": { "name": "Pico de piedra", "short": "Pico", "type": "tool", "tool": "pickaxe", "power": 4, "color": "#b8bcc4" },
+    "antorcha": { "name": "Antorcha", "type": "light", "color": "#f0b45a" },
+    "linterna": { "name": "Linterna de cristal", "type": "light", "color": "#8fe3e8" },
+    "hacha_lingote": { "name": "Hacha de lingote", "short": "Hacha+", "type": "tool", "tool": "axe", "power": 6, "color": "#e0a94a" },
+    "pico_lingote": { "name": "Pico de lingote", "short": "Pico+", "type": "tool", "tool": "pickaxe", "power": 7, "color": "#e0a94a" },
+    "espada_piedra": { "name": "Espada de piedra", "short": "Espada", "type": "weapon", "power": 5, "color": "#c7d0d8" },
+    "pala_piedra": { "name": "Pala de piedra", "short": "Pala", "type": "tool", "tool": "shovel", "power": 4, "color": "#b8bcc4" }
+  },
+  "resources": {
+    "tree": { "name": "Árbol", "verb": "Talar", "hp": 6, "tool": "axe", "loot": { "item": "madera", "amount": 2 } },
+    "pine": { "name": "Pino", "verb": "Talar", "hp": 7, "tool": "axe", "loot": { "item": "madera", "amount": 3 } },
+    "oak": { "name": "Roble", "verb": "Talar", "hp": 8, "tool": "axe", "loot": { "item": "madera", "amount": 3 } },
+    "autumn_tree": { "name": "Árbol otoñal", "verb": "Talar", "hp": 7, "tool": "axe", "loot": { "item": "madera", "amount": 2 } },
+    "cherry_tree": { "name": "Cerezo", "verb": "Talar", "hp": 6, "tool": "axe", "loot": { "item": "madera", "amount": 2 } },
+    "snow_pine": { "name": "Pino nevado", "verb": "Talar", "hp": 8, "tool": "axe", "loot": { "item": "madera", "amount": 3 } },
+    "dead_tree": { "name": "Árbol seco", "verb": "Talar", "hp": 5, "tool": "axe", "loot": { "item": "madera", "amount": 2 } },
+    "cactus": { "name": "Cactus", "verb": "Cortar", "hp": 5, "tool": "", "loot": { "item": "fibra", "amount": 2 } },
+    "reed": { "name": "Juncos", "verb": "Cortar", "hp": 1, "tool": "", "loot": { "item": "fibra", "amount": 2 } },
+    "mushroom": { "name": "Hongo", "verb": "Recoger", "hp": 1, "tool": "", "loot": { "item": "hongo", "amount": 1 } },
+    "crystal": { "name": "Cristal brillante", "verb": "Picar", "hp": 12, "tool": "pickaxe", "loot": { "item": "cristal", "amount": 2 } },
+    "rock": { "name": "Piedra", "verb": "Picar", "hp": 8, "tool": "pickaxe", "loot": { "item": "piedra", "amount": 2 } },
+    "bush": { "name": "Arbusto", "verb": "Recoger", "hp": 1, "tool": "", "loot": { "item": "fibra", "amount": 2 } },
+    "veta_hierro": { "name": "Veta de hierro", "verb": "Picar", "hp": 11, "tool": "pickaxe", "loot": { "item": "mineral", "amount": 3 } },
+    "veta_cristal": { "name": "Veta de cristal", "verb": "Picar", "hp": 14, "tool": "pickaxe", "loot": { "item": "cristal", "amount": 2 } }
+  }
+}

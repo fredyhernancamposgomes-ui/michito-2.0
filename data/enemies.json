@@ -1,0 +1,37 @@
+{
+  "bruto": {
+    "name": "Bruto",
+    "hp": 18,
+    "speed": 46,
+    "damage": 8,
+    "rate": 1.1,
+    "radius": 6,
+    "color": "#7a4a5a",
+    "drop": { "item": "fibra", "amount": 1 },
+    "score": 1
+  },
+  "jefe": {
+    "name": "Devorador",
+    "hp": 180,
+    "speed": 34,
+    "damage": 20,
+    "rate": 1.4,
+    "radius": 10,
+    "color": "#6a2a3a",
+    "drop": { "item": "nucleo", "amount": 1 },
+    "score": 10,
+    "boss": true
+  },
+  "topo_minero": {
+    "name": "Topo minero",
+    "hp": 70,
+    "speed": 52,
+    "damage": 12,
+    "rate": 1.0,
+    "radius": 9,
+    "color": "#6b4a34",
+    "drop": { "item": "mineral", "amount": 4 },
+    "score": 5,
+    "boss": true
+  }
+}

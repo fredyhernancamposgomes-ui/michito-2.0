@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hacha_piedra",
+    "out": "hacha_piedra",
+    "amount": 1,
+    "cost": { "madera": 2, "piedra": 2, "fibra": 1 }
+  },
+  {
+    "id": "pico_piedra",
+    "out": "pico_piedra",
+    "amount": 1,
+    "cost": { "madera": 2, "piedra": 3 }
+  },
+  {
+    "id": "antorcha",
+    "out": "antorcha",
+    "amount": 2,
+    "cost": { "madera": 1, "fibra": 2 }
+  },
+  {
+    "id": "linterna",
+    "out": "linterna",
+    "amount": 1,
+    "cost": { "madera": 1, "fibra": 1, "cristal": 2 }
+  },
+  {
+    "id": "espada_piedra",
+    "out": "espada_piedra",
+    "amount": 1,
+    "cost": { "madera": 1, "piedra": 3, "fibra": 1 }
+  },
+  {
+    "id": "pala_piedra",
+    "out": "pala_piedra",
+    "amount": 1,
+    "cost": { "madera": 2, "piedra": 2 }
+  },
+  {
+    "id": "hacha_lingote",
+    "out": "hacha_lingote",
+    "amount": 1,
+    "cost": { "madera": 2, "lingote": 2 }
+  },
+  {
+    "id": "pico_lingote",
+    "out": "pico_lingote",
+    "amount": 1,
+    "cost": { "madera": 2, "lingote": 3 }
+  }
+]
